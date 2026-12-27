@@ -1,0 +1,25 @@
+{
+  "updated_at": "2026-12-27 20:19:55",
+  "funds": {
+    "YAC": {
+      "title": "YAPI KREDİ PORTFÖY İKİNCİ FON SEPETİ FONU",
+      "date": "2026-12-25",
+      "price": 14.241049
+    },
+    "KZL": {
+      "title": "KUVEYT TÜRK PORTFÖY ALTIN KATILIM FONU",
+      "date": "2026-12-25",
+      "price": 25.437841
+    },
+    "TCD": {
+      "title": "TACİRLER PORTFÖY DEĞIŞKEN FON",
+      "date": "2026-12-25",
+      "price": 42.103559
+    },
+    "AFT": {
+      "title": "AK PORTFÖY YENİ TEKNOLOJİLER YABANCI HİSSE SENEDİ FONU",
+      "date": "2026-12-25",
+      "price": 0.863268
+    }
+  }
+}
